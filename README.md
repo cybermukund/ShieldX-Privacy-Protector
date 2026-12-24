@@ -150,6 +150,6 @@ ShieldX is hosted in a public GitHub repository.
 - No Personal Access Token (PAT) is required.
 - Use the HTTPS clone command directly.
 
-git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git
+git clone https://github.com/cybermukund/ShieldX-Privacy-Protector.git
 
 Note: Authentication may be required for private repositories or authenticated GitHub operations.
