@@ -27,7 +27,7 @@
 
 Clone the repository directly from GitHub:
 
-git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git
+git clone https://github.com/cybermukund/ShieldX-Privacy-Protector.git
 
 Move into the project directory:
 
@@ -131,13 +131,13 @@ Your privacy. Your control. Your Shield.
 ### ⚡ One-Line Setup (Linux / macOS)
 
 ```bash
-git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git && cd ShieldX-Privacy-Protector && chmod +x install.sh && ./install.sh
+git clone https://github.com/cybermukund/ShieldX-Privacy-Protector.git && cd ShieldX-Privacy-Protector && chmod +x install.sh && ./install.sh
 ```
 
 ### ⚡ One-Line Setup (Windows PowerShell)
 
 ```powershell
-git clone https://github.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector.git; if ($?) { Set-Location ShieldX-Privacy-Protector; if ($?) { .\install.ps1 } }
+git clone https://github.com/cybermukund/ShieldX-Privacy-Protector.git; if ($?) { Set-Location ShieldX-Privacy-Protector; if ($?) { .\install.ps1 } }
 ```
 
 **Note:** These commands clone the repository and run setup validation. Chrome loading remains manual.
