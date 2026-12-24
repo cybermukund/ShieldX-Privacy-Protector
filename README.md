@@ -1,7 +1,7 @@
 🛡️ ShieldX – Privacy Protector
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/poojavishwakarma24384-hub/ShieldX-Privacy-Protector/main/logo.png" width="180" alt="ShieldX Logo">
+  <img src="https://raw.githubusercontent.com/cybermukund/ShieldX-Privacy-Protector/main/logo.png" width="180" alt="ShieldX Logo">
 </p><h3 align="center">Your Privacy. Your Control. Your Shield.</h3><p align="center">
   A privacy-focused Chrome extension project designed to manage unwanted ads and tracking domains.
 </p><p align="center">
